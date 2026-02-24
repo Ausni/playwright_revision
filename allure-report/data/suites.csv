@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","6777","login valide","webkit","2026-02-24","passed","2026-02-24","","login.spec.ts","",""
+"","7750","login invalide","firefox","2026-02-24","passed","2026-02-24","","login.spec.ts","",""
+"","5196","login invalide","chromium","2026-02-24","passed","2026-02-24","","login.spec.ts","",""
+"","6902","login invalide","webkit","2026-02-24","passed","2026-02-24","","login.spec.ts","",""
+"","4748","login valide","chromium","2026-02-24","passed","2026-02-24","","login.spec.ts","",""
+"","6891","login valide","firefox","2026-02-24","passed","2026-02-24","","login.spec.ts","",""
